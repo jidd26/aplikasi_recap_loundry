@@ -1,0 +1,44 @@
+name: aplikasi_loundry
+description: "Aplikasi Rekap Laundry - CleanRecap"
+publish_to: 'none'
+
+version: 1.0.0+3
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  pdf: ^3.10.8
+  printing: ^5.11.1
+  path_provider: ^2.1.2
+  audioplayers: ^6.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: "^0.14.3"
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/logo.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+    - assets/sounds/click.mp3
+    - assets/sounds/success.mp3
+    - assets/sounds/muhehehe.mp3
+    - assets/sounds/Tony-Meow.mp3
+    - assets/sounds/miaww.wav
+    - assets/sounds/nyah.wav
+
